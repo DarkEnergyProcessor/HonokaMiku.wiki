@@ -1,0 +1,1 @@
+Copyright © 2036 Dark Energy Processor Corporation. **Some rights are not reserved**
