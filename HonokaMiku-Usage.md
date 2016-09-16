@@ -44,6 +44,8 @@ Example2: Cross-encrypt to SIF JP: `HonokaMiku -x j file.png`
 
 ###Embedded in application
 
-HonokaMiku is also designed to be embedable for other application. You need all files in `src` folder, except `HonokaMiku.cc` (which defines the main entry point for executable) and `CompilerName.h`. After you included those files in your project, simply include `DecrypterContext.h` in your source code and you can use HonokaMiku functions in your application.
+HonokaMiku is also designed to be embedable for other application. HonokaMiku is written under C++03 standard, so you need a C++ compiler which comply at least to C++03 standard. Most compilers today even already supports C++11 so you're good.
+
+You need all files in `src` folder, except `HonokaMiku.cc` (which defines the main entry point for executable) and `CompilerName.h`. After you included those files in your project, simply include `DecrypterContext.h` in your source code and you can use HonokaMiku functions in your application.
 
 For more documentation about the API functions, please see `DecrypterContext.h` or generate doxygen documentation from `DecrypterContext.h`.
